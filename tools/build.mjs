@@ -55,7 +55,7 @@ const en = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v.en : v);
 const ja = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v.ja ?? v.en : v);
 const list = (v) => (Array.isArray(ja(v)) ? ja(v) : []);
 const ui = (k) => I18N.ja[k] || I18N.en[k] || k;
-const workTitle = (w) => (typeof w.title === "string" ? w.title : w.title.en);
+const workTitle = (w) => (w.localizeTitle ? ja(w.title) : typeof w.title === "string" ? w.title : w.title.en);
 const workUrl = (w) => `work.html?id=${encodeURIComponent(w.id)}`;
 
 /* ---------- structured data (schema.org) ---------- */

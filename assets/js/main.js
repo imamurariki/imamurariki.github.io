@@ -38,8 +38,8 @@
   };
   const pad = (n) => String(n).padStart(2, "0");
   const toImage = (v) => (typeof v === "string" ? { src: v } : v || null);
-  // 作品名は固有名詞なので翻訳しない（{ en, ja } で書かれていても英語表記を使う）
-  const workTitle = (w) => (typeof w.title === "string" ? w.title : (w.title && w.title.en) || "");
+  // 明示した作品だけ日英を切り替え、それ以外の固有名詞は従来どおり英語表記を使う。
+  const workTitle = (w) => (w.localizeTitle ? tr(w.title) : typeof w.title === "string" ? w.title : (w.title && w.title.en) || "");
   // 作品写真（tools/build.mjs が photoDir から作る data/photos.js）。01 がメイン画像
   const photosOf = (w) => ((window.PHOTOS || {})[w.id] || []).map((src) => ({ src }));
   const workUrl = (w) => `work.html?id=${encodeURIComponent(w.id)}`;

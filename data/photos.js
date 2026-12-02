@@ -1,7 +1,11 @@
 // 自動生成（node tools/build.mjs）。編集しないでください。作品ごとの写真一覧（01 がメイン画像）
 window.PHOTOS = {
   "leather-cell-vest": [
-    "images/works/leather-cell-vest/photos/01.jpg"
+    "images/works/leather-cell-vest/photos/01.jpg",
+    "images/works/leather-cell-vest/photos/06.jpg",
+    "images/works/leather-cell-vest/photos/07.jpg",
+    "images/works/leather-cell-vest/photos/08.jpg",
+    "images/works/leather-cell-vest/photos/09.jpg"
   ],
   "curve-cell": [
     "images/works/curve-cell/photos/01.jpg",
@@ -13,5 +17,12 @@ window.PHOTOS = {
   ],
   "3d-printed-textiles": [
     "images/works/3d-printed-textiles/photos/01.jpg"
+  ],
+  "nuishiru": [
+    "images/works/nuishiru/photos/01.jpg",
+    "images/works/nuishiru/photos/02.jpg",
+    "images/works/nuishiru/photos/03.jpg",
+    "images/works/nuishiru/photos/04.jpg",
+    "images/works/nuishiru/photos/05.jpg"
   ]
 };
