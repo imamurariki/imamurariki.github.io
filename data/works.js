@@ -21,6 +21,7 @@
  *   id          URL用ID
  *   title       作品名。固有名詞なので翻訳せず、英語表記の文字列で書く
  *               （日本語表示でも同じ表記。{ en, ja } で書いても英語が使われます）
+ *   localizeTitle true の作品だけ title: { en, ja } を表示言語に合わせて切り替える（任意）
  *   year        制作年（作品名の下に表示）
  *   category    カテゴリー（現在は画面に表示していません。将来の再表示用に残しています）
  *   tags        将来のカテゴリー絞り込み用（design / technology / research）。現在は表示に使っていません
@@ -95,6 +96,10 @@ window.WORKS = [
         {
           title: { en: "Japan Leather Award 2026 — Project Page", ja: "ジャパンレザーアワード2026 作品掲載ページ" },
           url: "https://award.jlia.or.jp/2026/list/detail.php?no=J26A-0494",
+        },
+        {
+          title: { en: "Japan Leather Award 2026 — Winner Interview", ja: "ジャパンレザーアワード2026 受賞者インタビュー" },
+          url: "https://award.jlia.or.jp/interview/2026/imamura/",
         },
       ],
     },
@@ -208,5 +213,33 @@ window.WORKS = [
       { id: "nippori-fashion-design-contest-2026-exhibition" },
     ],
     // links: { data: [], articles: [] },  // 追加すると LINKS が表示されます
+  },
+
+  {
+    id: "nuishiru",
+    title: { en: "NUISHIRU", ja: "ぬいしる" },
+    localizeTitle: true,
+    year: "2026",
+    summary: {
+      en: "NUISHIRU by Riki Imamura: a system for creating flexible, sew-on tactile tags with braille and raised patterns using NUISHIRU CAD and 3D printing, tailored to individual tactile perception and uses.",
+      ja: "今村吏希による「ぬいしる」。ぬいしる CADと3Dプリンタを用い、触知のしやすさの個人差や用途に応じて、点字や凹凸の模様を備えた柔軟な縫いつけ式触知タグを制作するシステム。",
+    },
+    photoDir: "photo/nuishiru",
+    overview: {
+      en: [
+        "NUISHIRU is a system for creating tactile tags that convey information through braille and raised patterns, designed primarily for people who are blind or have low vision. The tags can be sewn onto fabric items such as clothing and bags.",
+        "Using dedicated configurator software called “NUISHIRU CAD,” users can freely customize the size, outline, braille content, and pattern structure of a tag to generate a 3D model. The resulting model can then be 3D printed to produce a flexible “NUISHIRU TAG.”",
+        "The project aims to establish a universal fabrication system that enables anyone, anywhere, at any time, to create soft tactile markers tailored to individual differences in tactile perception and intended uses.",
+      ],
+      ja: [
+        "主に視覚障害のある人を対象とした、点字や凹凸の模様によって情報を伝える触知タグの制作システム。制作したタグは、衣服やバッグなどの布地に縫いつけることができる。",
+        "専用のコンフィギュレーターソフトウェア「ぬいしる CAD」を用いて、タグの大きさや外形、点字の内容、模様の構造などを自由に調整し、3Dモデルを生成する。生成した3Dモデルを3Dプリンタで造形することで、柔軟性のある「ぬいしるタグ」を制作することができる。",
+        "いつでも、誰でも、どこでも、触知のしやすさの個人差や用途に応じた、柔らかな「触って分かる目印」を制作できるユニバーサルな仕組みを目指している。",
+      ],
+    },
+    credits: [
+      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
+      { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
+    ],
   },
 ];
