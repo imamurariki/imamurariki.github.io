@@ -2,10 +2,11 @@
 window.PHOTOS = {
   "nuishiru": [
     "images/works/nuishiru/photos/01.jpg",
-    "images/works/nuishiru/photos/02.jpg",
+    "images/works/nuishiru/photos/02.jpeg",
     "images/works/nuishiru/photos/03.jpg",
     "images/works/nuishiru/photos/04.jpg",
-    "images/works/nuishiru/photos/05.jpg"
+    "images/works/nuishiru/photos/05.jpg",
+    "images/works/nuishiru/photos/06.jpg"
   ],
   "3d-printed-textiles": [
     "images/works/3d-printed-textiles/photos/01.jpeg",
