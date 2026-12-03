@@ -27,7 +27,7 @@
  *   tags        将来のカテゴリー絞り込み用（design / technology / research）。現在は表示に使っていません
  *   summary     一行説明（検索結果・SNSシェア用。画面には表示されません）
  *   photoDir    写真の元フォルダ。01 がメイン画像と一覧のサムネイル、02 以降がページ下部の作品画像
- *               （ファイル名の順。jpg / png / webp）。元フォルダのファイルは変更されません
+ *               （ファイル名の順。jpg / png / webp / gif）。元フォルダのファイルは変更されません
  *   coverPosition 一覧の正方形サムネイルで切り抜く位置（CSS の object-position。例 "50% 30%" で上寄り）。省略時 "50% 50%"
  *   overviewLead 概要の冒頭に置く実績など（任意、日英対応）
  *   portfolio   概要の冒頭と本文の間に表示するPDFリンク { title, file }（任意）
@@ -47,6 +47,74 @@
  *   draft       true にすると非公開（一覧・詳細に出ません）
  */
 window.WORKS = [
+  {
+    id: "nuishiru",
+    title: { en: "NUISHIRU", ja: "ぬいしる" },
+    localizeTitle: true,
+    year: "2026",
+    summary: {
+      en: "NUISHIRU by Riki Imamura: a system for creating flexible, sew-on tactile tags with braille and raised patterns using NUISHIRU CAD and 3D printing, tailored to individual tactile perception and uses.",
+      ja: "今村吏希による「ぬいしる」。ぬいしる CADと3Dプリンタを用い、触知のしやすさの個人差や用途に応じて、点字や凹凸の模様を備えた柔軟な縫いつけ式触知タグを制作するシステム。",
+    },
+    photoDir: "photo/nuishiru",
+    overview: {
+      en: [
+        "NUISHIRU is a system for creating tactile tags that convey information through braille and raised patterns, designed primarily for people who are blind or have low vision. The tags can be sewn onto fabric items such as clothing and bags.",
+        "Using dedicated configurator software called “NUISHIRU CAD,” users can freely customize the size, outline, braille content, and pattern structure of a tag to generate a 3D model. The resulting model can then be 3D printed to produce a flexible “NUISHIRU TAG.”",
+        "The project aims to establish a universal fabrication system that enables anyone, anywhere, at any time, to create soft tactile markers tailored to individual differences in tactile perception and intended uses.",
+      ],
+      ja: [
+        "主に視覚障害のある人を対象とした、点字や凹凸の模様によって情報を伝える触知タグの制作システム。制作したタグは、衣服やバッグなどの布地に縫いつけることができる。",
+        "専用のコンフィギュレーターソフトウェア「ぬいしる CAD」を用いて、タグの大きさや外形、点字の内容、模様の構造などを自由に調整し、3Dモデルを生成する。生成した3Dモデルを3Dプリンタで造形することで、柔軟性のある「ぬいしるタグ」を制作することができる。",
+        "いつでも、誰でも、どこでも、触知のしやすさの個人差や用途に応じた、柔らかな「触って分かる目印」を制作できるユニバーサルな仕組みを目指す。",
+      ],
+    },
+    credits: [
+      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
+      { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
+    ],
+  },
+
+  {
+    id: "3d-printed-textiles",
+    title: "3D PRINTED TEXTILE FASHION",
+    year: "2026",
+    category: { en: "Textile / 3D Printing", ja: "テキスタイル / 3Dプリント" },
+    tags: ["research", "technology"],
+    summary: {
+      en: "3D PRINTED TEXTILE FASHION by Riki Imamura: directly 3D-printed garment-pattern textiles and custom DXF-to-STL software for efficient, sustainable garment production.",
+      ja: "今村吏希による 3D PRINTED TEXTILE FASHION。衣服の型紙形状にテキスタイルを直接3Dプリントし、独自のDXF・STL変換ソフトウェアとともに、効率的でサステナブルな衣服制作を目指す。",
+    },
+    photoDir: "photo/3",
+    overview: {
+      en: [
+        "A new approach to garment manufacturing that uses 3D printing to fabricate textiles directly in the shapes of garment patterns.",
+        "By directly fabricating textiles in the shapes of garment patterns and eliminating the cutting process, material offcuts generated during cutting can be significantly reduced. Controlling the textile structure and thickness also enables properties such as strength, flexibility, and stretchability to be tailored to specific applications.",
+        "Custom software has also been developed to import garment pattern data in DXF format and generate STL files for 3D printing. The textile structure and thickness can be parametrically adjusted to generate fabrication data suited to specific applications.",
+        "By integrating pattern design and textile fabrication into a single digital workflow, this project aims to enable more efficient and sustainable garment production.",
+      ],
+      ja: [
+        "3Dプリンタを用いて衣服の型紙形状を直接造形する、新たな衣服の製造方法。",
+        "型紙の形状に合わせてテキスタイルを直接造形し、裁断工程を省くことで、裁断時に発生する端材を大幅に削減できる。また、テキスタイルの構造や厚みを制御することで、強度や柔軟性、伸縮性など、用途に応じた特性を持たせることができる。",
+        "さらに、衣服の型紙のDXFデータを読み込み、3Dプリントに使用するSTLデータを生成する独自のソフトウェアを開発。テキスタイルの構造や厚みをパラメータとして調整することで、用途に応じた造形データを生成できる。",
+        "これにより、パターン設計からテキスタイルの造形までをデジタル上で一体化し、より効率的でサステナブルな衣服制作の実現を目指す。",
+      ],
+    },
+    credits: [
+      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
+      { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
+    ],
+    // 関連作品（ZERO CUT PATTERN / EXTENDED SKIN）での実績。テキスタイル研究そのものの受賞ではない
+    awards: [
+      { id: "nippori-2026", relatedWork: "ZERO CUT PATTERN" },
+      { id: "nfdt-2027", relatedWork: "EXTENDED SKIN" },
+    ],
+    exhibitions: [
+      { id: "nippori-fashion-design-contest-2026-exhibition" },
+    ],
+    // links: { data: [], articles: [] },  // 追加すると LINKS が表示されます
+  },
+
   {
     id: "leather-cell-vest",
     title: "LEATHER CELL VEST",
@@ -173,73 +241,5 @@ window.WORKS = [
         },
       ],
     },
-  },
-
-  {
-    id: "3d-printed-textiles",
-    title: "3D PRINTED TEXTILES",
-    year: "2026",
-    category: { en: "Textile / 3D Printing", ja: "テキスタイル / 3Dプリント" },
-    tags: ["research", "technology"],
-    summary: {
-      en: "3D PRINTED TEXTILES by Riki Imamura: research into garment production by directly 3D printing textiles in the shapes of clothing patterns, with software that converts DXF patterns into STL files.",
-      ja: "今村吏希による 3D PRINTED TEXTILES。3Dプリンタで衣服の型紙形状を直接造形する製造方法と、DXFの型紙データからSTLデータを生成するソフトウェアの開発。",
-    },
-    photoDir: "photo/3",
-    overview: {
-      en: [
-        "This project explores a new approach to garment production by directly 3D printing textile structures in the shapes of clothing patterns.",
-        "By eliminating the conventional fabric-cutting stage, the process aims to reduce the material offcuts generated during garment production. Controlling the structure and thickness of the printed textiles also makes it possible to introduce properties such as flexibility and stretchability according to their intended applications.",
-        "I am also developing software that reads garment pattern data in DXF format and generates STL files for 3D printing based on parameters such as structural design and thickness.",
-        "By integrating pattern design with textile fabrication, this approach aims to enable a more efficient and adaptable garment production process.",
-      ],
-      ja: [
-        "3Dプリンタを用いて衣服の型紙形状を直接造形する、新たな衣服製造方法の探究。",
-        "従来の布地の裁断工程を省くことで、裁断時に発生する端材の削減を目指している。また、テキスタイルの構造や厚みを制御することにより、柔軟性や伸縮性など、用途に応じた特性を持たせることができる。",
-        "さらに、衣服の型紙のDXFデータを読み込み、構造や厚みなどのパラメータを設定することで、3Dプリントに使用するSTLデータを生成するソフトウェアを開発している。",
-        "これにより、パターン設計からテキスタイルの造形までを一体化し、より効率的で柔軟な衣服制作の実現を目指している。",
-      ],
-    },
-    credits: [
-      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
-      { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
-    ],
-    // 関連作品（ZERO CUT PATTERN / EXTENDED SKIN）での実績。テキスタイル研究そのものの受賞ではない
-    awards: [
-      { id: "nippori-2026", relatedWork: "ZERO CUT PATTERN" },
-      { id: "nfdt-2027", relatedWork: "EXTENDED SKIN" },
-    ],
-    exhibitions: [
-      { id: "nippori-fashion-design-contest-2026-exhibition" },
-    ],
-    // links: { data: [], articles: [] },  // 追加すると LINKS が表示されます
-  },
-
-  {
-    id: "nuishiru",
-    title: { en: "NUISHIRU", ja: "ぬいしる" },
-    localizeTitle: true,
-    year: "2026",
-    summary: {
-      en: "NUISHIRU by Riki Imamura: a system for creating flexible, sew-on tactile tags with braille and raised patterns using NUISHIRU CAD and 3D printing, tailored to individual tactile perception and uses.",
-      ja: "今村吏希による「ぬいしる」。ぬいしる CADと3Dプリンタを用い、触知のしやすさの個人差や用途に応じて、点字や凹凸の模様を備えた柔軟な縫いつけ式触知タグを制作するシステム。",
-    },
-    photoDir: "photo/nuishiru",
-    overview: {
-      en: [
-        "NUISHIRU is a system for creating tactile tags that convey information through braille and raised patterns, designed primarily for people who are blind or have low vision. The tags can be sewn onto fabric items such as clothing and bags.",
-        "Using dedicated configurator software called “NUISHIRU CAD,” users can freely customize the size, outline, braille content, and pattern structure of a tag to generate a 3D model. The resulting model can then be 3D printed to produce a flexible “NUISHIRU TAG.”",
-        "The project aims to establish a universal fabrication system that enables anyone, anywhere, at any time, to create soft tactile markers tailored to individual differences in tactile perception and intended uses.",
-      ],
-      ja: [
-        "主に視覚障害のある人を対象とした、点字や凹凸の模様によって情報を伝える触知タグの制作システム。制作したタグは、衣服やバッグなどの布地に縫いつけることができる。",
-        "専用のコンフィギュレーターソフトウェア「ぬいしる CAD」を用いて、タグの大きさや外形、点字の内容、模様の構造などを自由に調整し、3Dモデルを生成する。生成した3Dモデルを3Dプリンタで造形することで、柔軟性のある「ぬいしるタグ」を制作することができる。",
-        "いつでも、誰でも、どこでも、触知のしやすさの個人差や用途に応じた、柔らかな「触って分かる目印」を制作できるユニバーサルな仕組みを目指している。",
-      ],
-    },
-    credits: [
-      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
-      { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
-    ],
   },
 ];

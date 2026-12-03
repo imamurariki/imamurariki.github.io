@@ -24,7 +24,7 @@ const base = SITE.baseUrl.replace(/\/?$/, "/");
 // works.js の photoDir（例 photo/L）の画像を images/works/<id>/photos/ にコピーし、
 // ファイル名順の一覧を data/photos.js に書き出す。元フォルダのファイルは読むだけで変更しない。
 // （photo/ は Git に含めないため、元フォルダがない環境では公開用フォルダの中身をそのまま使う）
-const IMAGE = /\.(jpe?g|png|webp)$/i;
+const IMAGE = /\.(jpe?g|png|webp|gif)$/i;
 const byName = (a, b) => a.localeCompare(b, "en", { numeric: true });
 const sameFile = (a, b) => existsSync(b) && readFileSync(a).equals(readFileSync(b));
 const PHOTOS = {};
