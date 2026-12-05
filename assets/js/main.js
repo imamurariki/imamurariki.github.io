@@ -344,7 +344,7 @@
       .filter(Boolean);
   }
 
-  // LINKS：3Dデータと掲載記事。まだないものは「公開準備中」「追加予定」と表示する
+  // LINKS：設定したカテゴリーだけ表示。明示的な空配列は公開準備中などの表示を維持する。
   function workLinks(links) {
     const linkTitle = (title, href) => {
       const t = esc(tr(title) || href);
@@ -369,7 +369,12 @@
     const articles = list(links.articles).map((r) =>
       item(linkTitle(r.title, r.url), [tr(r.source)], r.url ? "" : ui("toBeAdded"))
     );
-    return group(ui("data3d"), data, ui("comingSoon")) + group(ui("articles"), articles, ui("toBeAdded"));
+    const software = list(links.software).map((s) =>
+      item(linkTitle(s.title, s.url), [tr(s.description)], s.url ? "" : ui("comingSoon"))
+    );
+    return (links.data != null ? group(ui("data3d"), data, ui("comingSoon")) : "")
+      + (links.articles != null ? group(ui("articles"), articles, ui("toBeAdded")) : "")
+      + (links.software != null ? group(ui("software"), software, ui("comingSoon")) : "");
   }
 
   function renderNotFound(main) {

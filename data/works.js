@@ -38,12 +38,14 @@
  *                 関連作品の実績のときは { id: "...", relatedWork: "作品名" }
  *   exhibitions 展示歴。profile.js の exhibitions の id を参照（任意。未設定・空なら非表示）
  *                 [{ id: "ykk-fastening-creation-2027" }]
- *   links       リンク（この項目を書いた作品だけ LINKS を表示）
+ *   links       リンク（設定したカテゴリーだけ表示。明示的な空配列は公開準備中などを表示）
  *                 data      3Dデータ [{ title, url, file, description, license, licenseUrl }]
  *                             url = 外部の公開ページ / file = このサイト内のファイル（例 "files/leather-cell-vest/vest.stl"）
  *                             空 [] のときは「公開準備中 / Coming soon」と表示
  *                 articles  掲載歴（掲載記事・外部リンク） [{ title, source, url }]
  *                             空 [] のとき、または url がないときは「追加予定 / To be added」と表示
+ *                 software  専用コンフィギュレーターソフトウェア [{ title, url, description }]
+ *                             空 [] のとき、または url がないときは「公開準備中 / Coming soon」と表示
  *   draft       true にすると非公開（一覧・詳細に出ません）
  */
 window.WORKS = [
@@ -57,6 +59,10 @@ window.WORKS = [
       ja: "今村吏希による「ぬいしる」。ぬいしる CADと3Dプリンタを用い、触知のしやすさの個人差や用途に応じて、点字や凹凸の模様を備えた柔軟な縫いつけ式触知タグを制作するシステム。",
     },
     photoDir: "photo/nuishiru",
+    portfolio: {
+      title: { en: "View full portfolio (PDF)", ja: "ポートフォリオはこちら（PDF）" },
+      file: "files/nuishiru_portfolio.pdf",
+    },
     overview: {
       en: [
         "NUISHIRU is a system for creating tactile tags that convey information through braille and raised patterns, designed primarily for people who are blind or have low vision. The tags can be sewn onto fabric items such as clothing and bags.",
@@ -73,6 +79,18 @@ window.WORKS = [
       { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
       { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
     ],
+    links: {
+      software: [
+        {
+          title: { en: "NUISHIRU CAD", ja: "ぬいしるCAD" },
+          url: "https://nuishiru-cad.vercel.app",
+          description: {
+            en: "A dedicated web application for generating 3D models of NUISHIRU tags in STL format. The generated data can be used to produce NUISHIRU tags with a 3D printer.",
+            ja: "ぬいしるタグの3Dデータ（STL形式）を生成するための専用Webアプリです。生成したデータを使って、3Dプリンタでぬいしるタグを制作できます。",
+          },
+        },
+      ],
+    },
   },
 
   {
@@ -233,12 +251,6 @@ window.WORKS = [
             ja: "3Dモデル（STL）：CC BY-NC 4.0。作者表記・ライセンスへのリンク・改変の明示を条件に、非営利での利用・改変・再配布が可能です。",
           },
           licenseUrl: "https://github.com/imamurariki/curve-cell-bag/blob/main/LICENSE.md",
-        },
-      ],
-      articles: [
-        {
-          title: { en: "26th YKK FASTENING AWARDS — Results", ja: "第26回YKKファスニングアワード 審査結果" },
-          url: "https://www.ykk.com/fa/award/result/",
         },
       ],
     },
