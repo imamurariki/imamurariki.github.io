@@ -22,9 +22,9 @@ window.SITE = {
     knowsAbout: ["Fashion Design", "Digital Fabrication", "3D Printing", "Sustainable Fashion"],
     pages: {
       works: {
-        title: "今村吏希 | Riki Imamura — Fashion Design / Digital Fabrication",
+        title: "今村吏希 | Riki Imamura — Portfolio",
         description:
-          "今村吏希（Riki Imamura）のポートフォリオ。3Dプリントによる衣服やプロダクトのデザインと、新しい製造方法を探究しています。Portfolio of Riki Imamura: Fashion Design, Digital Fabrication, 3D Printing and Sustainable Fashion.",
+          "今村吏希（Riki Imamura）の公式ポートフォリオ。デザインとテクノロジーを軸に、3Dプリント、衣服、プロダクト、ソフトウェアの設計・開発を行っています。",
       },
       about: {
         title: "About — 今村吏希 | Riki Imamura",

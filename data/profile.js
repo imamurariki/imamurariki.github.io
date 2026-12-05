@@ -91,6 +91,24 @@ window.PROFILE = {
   // 展示歴（任意）
   exhibitions: [
     {
+      id: "japan-leather-award-2026-exhibition",
+      year: "2026",
+      title: { en: "Exploring the Future of Leather", ja: "革と未来を覗く展" },
+      detail: {
+        en: [
+          "Japan Leather Award 2026 — Exhibition of Award-Winning and Selected Works",
+          "Related work: LEATHER CELL VEST",
+          "Tokyo: Rand Omotesando (December 5–13, 2026)",
+        ],
+        ja: [
+          "ジャパンレザーアワード2026 受賞・入賞作品展",
+          "関連作品：LEATHER CELL VEST",
+          "東京：Rand表参道（2026年12月5日〜13日）",
+        ],
+      },
+      url: "https://award.jlia.or.jp/2026/",
+    },
+    {
       id: "nippori-fashion-design-contest-2026-exhibition",
       year: "2026",
       title: { en: "Nippori Fashion Design Contest 2026 — Public Exhibition", ja: "日暮里ファッションデザインコンテスト2026公開展示会" },

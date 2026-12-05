@@ -144,6 +144,7 @@ window.WORKS = [
     },
     credits: [{ label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" }],
     awards: [{ id: "japan-leather-award-2026" }],
+    exhibitions: [{ id: "japan-leather-award-2026-exhibition" }],
     links: {
       data: [
         {
