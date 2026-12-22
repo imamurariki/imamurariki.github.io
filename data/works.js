@@ -50,6 +50,191 @@
  */
 window.WORKS = [
   {
+    id: "kirigami-bag",
+    title: "KIRIGAMI BAG",
+    year: "2026",
+    category: { en: "Structure / 3D Printing", ja: "構造 / 3Dプリント" },
+    tags: ["design", "technology"],
+    summary: {
+      en: "KIRIGAMI BAG by Riki Imamura is a 3D-printed sheet that opens into a bag when lifted. A custom configurator generates STL files for different shapes and slit patterns.",
+      ja: "今村吏希による KIRIGAMI BAG。切り紙に着想を得た、持ち上げると平面から立体へ変形する3Dプリントバッグ。専用ソフトウェアで外形やスリットの配置を調整し、STLデータを生成できる。",
+    },
+    photoDir: "photo/kirigami-bag",
+    overview: {
+      en: [
+        "A 3D-printed bag inspired by the structure of kirigami, transforming from a flat sheet into a three-dimensional form.",
+        "A flat structure incorporating slits is fabricated as a single piece and expands into a three-dimensional bag when lifted. It requires no cutting, sewing, or assembly and can be stored flat when not in use.",
+        "Dedicated configurator software has also been developed to generate STL files for 3D printing by parametrically adjusting the bag’s outline, slit arrangement, thickness, and other design parameters. This enables users to design and fabricate bags tailored to their individual needs and preferences.",
+      ],
+      ja: [
+        "切り紙の構造に着想を得た、平面から立体へと変形する3Dプリントバッグ。",
+        "スリットを設けた平面形状を一体造形し、持ち上げることで立体的なバッグへと展開する。裁断・縫製・組立工程を一切必要とせず、使用しない際には平面状に収納することができる。",
+        "さらに、バッグの外形やスリットの配置、厚みなどをパラメータとして調整し、3Dプリントに使用するSTLデータを生成する専用のコンフィギュレーターソフトウェアを開発。用途や好みに応じたバッグの設計・制作を可能にしている。",
+      ],
+    },
+    credits: [
+      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
+      { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
+    ],
+  },
+
+  {
+    id: "leather-cell-vest",
+    title: "LEATHER CELL VEST",
+    year: "2026",
+    category: { en: "Fashion Design / 3D Printing", ja: "ファッションデザイン / 3Dプリント" },
+    tags: ["design", "technology"],
+    summary: {
+      en: "LEATHER CELL VEST by Riki Imamura: a modular vest assembled from “LEATHER CELL” units made of 3D-printed components and 0.3 mm-thick sheepskin leather.",
+      ja: "今村吏希による LEATHER CELL VEST。3Dプリントパーツと0.3mm厚のシープレザーによるユニット「LEATHER CELL」を組み合わせたモジュール式のベスト。",
+    },
+    photoDir: "photo/L",
+    overviewLead: {
+      en: "Grand Prix-winning work of the Japan Leather Award 2026.",
+      ja: "ジャパンレザーアワード2026グランプリ作品。",
+    },
+    overview: {
+      en: [
+        "Conventional leather garments are made by cutting materials according to patterns and assembling them through sewing, making localized repairs and significant changes to the silhouette difficult.",
+        "LEATHER CELL VEST proposes an alternative approach to garment construction through a modular system.",
+        "Individual units called “LEATHER CELL,” made from 3D-printed components and 0.3 mm-thick sheepskin leather, are assembled to follow the contours of the body. This structure allows individual units to be replaced or repaired, while also enabling the silhouette to be reconfigured.",
+      ],
+      ja: [
+        "従来のレザー衣服は、型紙に沿って素材を裁断し、縫製によって仕立てられるため、部分的な修理や大幅なシルエットの変更が難しい。",
+        "LEATHER CELL VESTは、こうした課題に対してモジュール構造による新たな衣服のあり方を提案する作品である。",
+        "3Dプリントパーツと0.3mm厚のシープレザーから構成される独自のユニット「LEATHER CELL」を、身体の形状に沿って組み合わせることで、個々のユニットの交換・修理や、組み替えによるシルエットの変更を可能にしている。",
+      ],
+    },
+    credits: [{ label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" }],
+    awards: [{ id: "japan-leather-award-2026" }],
+    exhibitions: [{ id: "japan-leather-award-2026-exhibition" }],
+    links: {
+      data: [
+        {
+          title: { en: "3D Model & Printing Guide (ZIP)", ja: "3Dモデル・プリントガイド(ZIP)" },
+          url: "https://github.com/imamurariki/leather-cell-vest/releases/download/v1.0.0/leather-cell-vest.zip",
+          description: {
+            en: "Includes 3D-printable LEATHER CELL components and a printing guide. This is not a complete 3D model of the assembled vest.",
+            ja: "LEATHER CELL VESTに使用した3Dプリント用セルパーツとプリントガイドを収録しています。完成したベスト全体の3Dモデルではありません。",
+          },
+          license: {
+            en: "3D model (STL): CC BY-NC 4.0. Non-commercial use, modification and redistribution are permitted with attribution, a license link and an indication of changes.",
+            ja: "3Dモデル（STL）：CC BY-NC 4.0。作者表記・ライセンスへのリンク・改変の明示を条件に、非営利での利用・改変・再配布が可能です。",
+          },
+          licenseUrl: "https://github.com/imamurariki/leather-cell-vest/blob/main/LICENSE.md",
+        },
+      ],
+      articles: [
+        {
+          title: { en: "Japan Leather Award 2026 — Project Page", ja: "ジャパンレザーアワード2026 作品掲載ページ" },
+          url: "https://award.jlia.or.jp/2026/list/detail.php?no=J26A-0494",
+        },
+        {
+          title: { en: "Japan Leather Award 2026 — Winner Interview", ja: "ジャパンレザーアワード2026 受賞者インタビュー" },
+          url: "https://award.jlia.or.jp/interview/2026/imamura/",
+        },
+      ],
+    },
+  },
+
+  {
+    id: "curve-cell",
+    title: "CURVE CELL BAG (hexa)",
+    year: "2026",
+    category: { en: "Structure / 3D Printing", ja: "構造 / 3Dプリント" },
+    tags: ["design", "technology"],
+    summary: {
+      en: "CURVE CELL BAG (hexa) by Riki Imamura: a modular bag of “CURVE CELL” units made with 3D-printed components and YKK’s PLANCER® snap fasteners, joined without adhesives.",
+      ja: "今村吏希による CURVE CELL BAG (hexa)。3DプリントパーツとYKKのスナップボタン「PLANCER®」によるユニット「CURVE CELL」を、接着剤を使わずに組み合わせたモジュール式のバッグ。",
+    },
+    photoDir: "photo/C",
+    overviewLead: {
+      en: "Selected work in the Fashion Goods Category of the 26th YKK FASTENING AWARDS.",
+      ja: "第26回YKKファスニングアワードファッショングッズ部門入選作品。",
+    },
+    portfolio: {
+      title: { en: "View full portfolio (PDF)", ja: "ポートフォリオはこちら（PDF）" },
+      file: "files/ykk_portfolio.pdf",
+    },
+    overview: {
+      en: [
+        "CURVE CELL BAG (hexa) is a modular bag constructed from individual “CURVE CELL” units made with 3D-printed components and YKK’s PLANCER® snap fasteners.",
+        "Inspired by the interlacing structure of plain-woven fabric, the units are connected without the use of adhesives.",
+        "By rearranging the CURVE CELL units, the bag can be adapted in size and color to suit different uses and preferences. Its modular construction also allows individual units to be replaced or repaired.",
+      ],
+      ja: [
+        "3DプリントパーツとYKKのスナップボタン「PLANCER®」から構成される独自のユニット「CURVE CELL」を組み合わせた、モジュール式のバッグ。",
+        "布地の平織りに着想を得た独特の構造により、接着剤を一切使用せずに各ユニットを接合している。",
+        "CURVE CELLを組み替えることで、用途や好みに応じたサイズやカラーへの変更が可能であり、個々のユニットの交換・修理にも対応している。",
+      ],
+    },
+    credits: [
+      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
+      {
+        label: { en: "Intellectual Property Rights", ja: "知的財産権" },
+        value: {
+          en: "Assigned to YKK Corporation or its designated company under the entry rules of the 26th YKK FASTENING AWARDS (2026).",
+          ja: "第26回YKKファスニングアワード（2026年度）の募集要項に基づき、YKK株式会社またはその指定会社に譲渡。",
+        },
+      },
+    ],
+    awards: [{ id: "ykk-fastening-awards-26" }],
+    exhibitions: [
+      { id: "ykk-fastening-creation-2027" },
+    ],
+    links: {
+      data: [
+        {
+          title: { en: "3D Model & Printing Guide (ZIP)", ja: "3Dモデル・プリントガイド(ZIP)" },
+          url: "https://github.com/imamurariki/curve-cell-bag/releases/download/v1.0.0/curve-cell-bag.zip",
+          description: {
+            en: "Includes 3D-printable CURVE CELL components and a printing guide. This is not a complete 3D model of the assembled bag.",
+            ja: "CURVE CELL BAGに使用した3Dプリント用セルパーツとプリントガイドを収録しています。完成したバッグ全体の3Dモデルではありません。",
+          },
+          license: {
+            en: "3D model (STL): CC BY-NC 4.0. Non-commercial use, modification and redistribution are permitted with attribution, a license link and an indication of changes.",
+            ja: "3Dモデル（STL）：CC BY-NC 4.0。作者表記・ライセンスへのリンク・改変の明示を条件に、非営利での利用・改変・再配布が可能です。",
+          },
+          licenseUrl: "https://github.com/imamurariki/curve-cell-bag/blob/main/LICENSE.md",
+        },
+      ],
+    },
+  },
+
+  {
+    id: "extended-skin",
+    title: "EXTENDED SKIN",
+    year: "2026",
+    category: { en: "Fashion Design / 3D Printing", ja: "ファッションデザイン / 3Dプリント" },
+    tags: ["design", "technology"],
+    summary: {
+      en: "EXTENDED SKIN by Riki Imamura explores clothing as an extension of the skin. Textiles are 3D printed directly in garment pattern shapes with distinct properties for each part.",
+      ja: "今村吏希による EXTENDED SKIN。肌の拡張による身体表現を探求し、パーツごとに構造を変えたテキスタイルを衣服の型紙形状に直接3Dプリントすることで、裁断時の端材をなくした作品。",
+    },
+    photoDir: "photo/extended-skin",
+    overviewLead: {
+      en: "A work that passed the first screening of Next Fashion Designer of Tokyo 2027.",
+      ja: "Next Fashion Designer of Tokyo 2027 一次審査通過作品。",
+    },
+    overview: {
+      en: [
+        "Today, it has become common to select clothing based on physical characteristics, including skin tone and body shape, through approaches such as personal color analysis and body shape analysis.",
+        "EXTENDED SKIN questions this relationship and explores new forms of bodily expression by extending the skin itself.",
+        "Garment pattern pieces are directly fabricated using 3D printing to express the extension of the skin. Eliminating the cutting process also eliminates material offcuts generated during cutting.",
+        "By employing different structures of custom-developed 3D-printed textiles, individual garment components can exhibit distinct functional properties while using the same material.",
+      ],
+      ja: [
+        "現代では、パーソナルカラー診断や骨格診断など、肌をはじめとする身体的特徴を基準に衣服を選ぶことが一般的になっている。",
+        "EXTENDED SKINは、こうした関係性を問い直し、肌そのものを拡張することで、新たな身体表現を追求する試みである。",
+        "3Dプリンタを用いて衣服の型紙形状を直接造形することで、皮膚の拡張を表現する。また、裁断工程を省くことで、裁断時に発生する端材をなくしている。",
+        "独自に開発した3Dプリントテキスタイルの構造を使い分けることで、同一の素材を用いながらも、パーツごとに異なる機能性を持たせている。",
+      ],
+    },
+    credits: [{ label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" }],
+    awards: [{ id: "nfdt-2027" }],
+  },
+
+  {
     id: "nuishiru",
     title: { en: "NUISHIRU", ja: "ぬいしる" },
     localizeTitle: true,
@@ -131,128 +316,5 @@ window.WORKS = [
       { id: "nippori-fashion-design-contest-2026-exhibition" },
     ],
     // links: { data: [], articles: [] },  // 追加すると LINKS が表示されます
-  },
-
-  {
-    id: "leather-cell-vest",
-    title: "LEATHER CELL VEST",
-    year: "2026",
-    category: { en: "Fashion Design / 3D Printing", ja: "ファッションデザイン / 3Dプリント" },
-    tags: ["design", "technology"],
-    summary: {
-      en: "LEATHER CELL VEST by Riki Imamura: a modular vest assembled from “LEATHER CELL” units made of 3D-printed components and 0.3 mm-thick sheepskin leather.",
-      ja: "今村吏希による LEATHER CELL VEST。3Dプリントパーツと0.3mm厚のシープレザーによるユニット「LEATHER CELL」を組み合わせたモジュール式のベスト。",
-    },
-    photoDir: "photo/L",
-    overviewLead: {
-      en: "Grand Prix-winning work of the Japan Leather Award 2026.",
-      ja: "ジャパンレザーアワード2026グランプリ作品。",
-    },
-    overview: {
-      en: [
-        "Conventional leather garments are made by cutting materials according to patterns and assembling them through sewing, making localized repairs and significant changes to the silhouette difficult.",
-        "LEATHER CELL VEST proposes an alternative approach to garment construction through a modular system.",
-        "Individual units called “LEATHER CELL,” made from 3D-printed components and 0.3 mm-thick sheepskin leather, are assembled to follow the contours of the body. This structure allows individual units to be replaced or repaired, while also enabling the silhouette to be reconfigured.",
-      ],
-      ja: [
-        "従来のレザー衣服は、型紙に沿って素材を裁断し、縫製によって仕立てられるため、部分的な修理や大幅なシルエットの変更が難しい。",
-        "LEATHER CELL VESTは、こうした課題に対してモジュール構造による新たな衣服のあり方を提案する作品である。",
-        "3Dプリントパーツと0.3mm厚のシープレザーから構成される独自のユニット「LEATHER CELL」を、身体の形状に沿って組み合わせることで、個々のユニットの交換・修理や、組み替えによるシルエットの変更を可能にしている。",
-      ],
-    },
-    credits: [{ label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" }],
-    awards: [{ id: "japan-leather-award-2026" }],
-    exhibitions: [{ id: "japan-leather-award-2026-exhibition" }],
-    links: {
-      data: [
-        {
-          title: { en: "3D Model & Printing Guide (ZIP)", ja: "3Dモデル・プリントガイド(ZIP)" },
-          url: "https://github.com/imamurariki/leather-cell-vest/releases/download/v1.0.0/leather-cell-vest.zip",
-          description: {
-            en: "Includes 3D-printable LEATHER CELL components and a printing guide. This is not a complete 3D model of the assembled vest.",
-            ja: "LEATHER CELL VESTに使用した3Dプリント用セルパーツとプリントガイドを収録しています。完成したベスト全体の3Dモデルではありません。",
-          },
-          license: {
-            en: "3D model (STL): CC BY-NC 4.0. Non-commercial use, modification and redistribution are permitted with attribution, a license link and an indication of changes.",
-            ja: "3Dモデル（STL）：CC BY-NC 4.0。作者表記・ライセンスへのリンク・改変の明示を条件に、非営利での利用・改変・再配布が可能です。",
-          },
-          licenseUrl: "https://github.com/imamurariki/leather-cell-vest/blob/main/LICENSE.md",
-        },
-      ],
-      articles: [
-        {
-          title: { en: "Japan Leather Award 2026 — Project Page", ja: "ジャパンレザーアワード2026 作品掲載ページ" },
-          url: "https://award.jlia.or.jp/2026/list/detail.php?no=J26A-0494",
-        },
-        {
-          title: { en: "Japan Leather Award 2026 — Winner Interview", ja: "ジャパンレザーアワード2026 受賞者インタビュー" },
-          url: "https://award.jlia.or.jp/interview/2026/imamura/",
-        },
-      ],
-    },
-  },
-
-  {
-    id: "curve-cell",
-    title: "CURVE CELL BAG",
-    year: "2026",
-    category: { en: "Structure / 3D Printing", ja: "構造 / 3Dプリント" },
-    tags: ["design", "technology"],
-    summary: {
-      en: "CURVE CELL BAG by Riki Imamura: a modular bag of “CURVE CELL” units made with 3D-printed components and YKK’s PLANCER® snap fasteners, joined without adhesives.",
-      ja: "今村吏希による CURVE CELL BAG。3DプリントパーツとYKKのスナップボタン「PLANCER®」によるユニット「CURVE CELL」を、接着剤を使わずに組み合わせたモジュール式のバッグ。",
-    },
-    photoDir: "photo/C",
-    overviewLead: {
-      en: "Selected work in the Fashion Goods Category of the 26th YKK FASTENING AWARDS.",
-      ja: "第26回YKKファスニングアワードファッショングッズ部門入選作品。",
-    },
-    portfolio: {
-      title: { en: "View full portfolio (PDF)", ja: "ポートフォリオはこちら（PDF）" },
-      file: "files/ykk_portfolio.pdf",
-    },
-    overview: {
-      en: [
-        "CURVE CELL BAG is a modular bag constructed from individual “CURVE CELL” units made with 3D-printed components and YKK’s PLANCER® snap fasteners.",
-        "Inspired by the interlacing structure of plain-woven fabric, the units are connected without the use of adhesives.",
-        "By rearranging the CURVE CELL units, the bag can be adapted in size and color to suit different uses and preferences. Its modular construction also allows individual units to be replaced or repaired.",
-      ],
-      ja: [
-        "3DプリントパーツとYKKのスナップボタン「PLANCER®」から構成される独自のユニット「CURVE CELL」を組み合わせた、モジュール式のバッグ。",
-        "布地の平織りに着想を得た独特の構造により、接着剤を一切使用せずに各ユニットを接合している。",
-        "CURVE CELLを組み替えることで、用途や好みに応じたサイズやカラーへの変更が可能であり、個々のユニットの交換・修理にも対応している。",
-      ],
-    },
-    credits: [
-      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
-      {
-        label: { en: "Intellectual Property Rights", ja: "知的財産権" },
-        value: {
-          en: "Assigned to YKK Corporation or its designated company under the entry rules of the 26th YKK FASTENING AWARDS (2026).",
-          ja: "第26回YKKファスニングアワード（2026年度）の募集要項に基づき、YKK株式会社またはその指定会社に譲渡。",
-        },
-      },
-    ],
-    awards: [{ id: "ykk-fastening-awards-26" }],
-    exhibitions: [
-      { id: "ykk-fastening-creation-2027" },
-    ],
-    links: {
-      data: [
-        {
-          title: { en: "3D Model & Printing Guide (ZIP)", ja: "3Dモデル・プリントガイド(ZIP)" },
-          url: "https://github.com/imamurariki/curve-cell-bag/releases/download/v1.0.0/curve-cell-bag.zip",
-          description: {
-            en: "Includes 3D-printable CURVE CELL components and a printing guide. This is not a complete 3D model of the assembled bag.",
-            ja: "CURVE CELL BAGに使用した3Dプリント用セルパーツとプリントガイドを収録しています。完成したバッグ全体の3Dモデルではありません。",
-          },
-          license: {
-            en: "3D model (STL): CC BY-NC 4.0. Non-commercial use, modification and redistribution are permitted with attribution, a license link and an indication of changes.",
-            ja: "3Dモデル（STL）：CC BY-NC 4.0。作者表記・ライセンスへのリンク・改変の明示を条件に、非営利での利用・改変・再配布が可能です。",
-          },
-          licenseUrl: "https://github.com/imamurariki/curve-cell-bag/blob/main/LICENSE.md",
-        },
-      ],
-    },
   },
 ];
