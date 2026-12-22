@@ -68,7 +68,7 @@ window.PROFILE = {
     {
       id: "nfdt-2027",
       year: "2026",
-      title: "Next Fashion Designer of Tokyo 2027",
+      title: { en: "Next Fashion Designer of Tokyo 2027 (Free Category)", ja: "Next Fashion Designer of Tokyo 2027（フリー部門）" },
       status: { en: "Passed the First Screening", ja: "一次審査通過" },
       url: "https://nfdt.metro.tokyo.lg.jp/primary-selection2027_free/",
     },
@@ -133,13 +133,13 @@ window.PROFILE = {
       detail: {
         en: [
           "26th YKK FASTENING AWARDS — Selected Works Fashion Show",
-          "Related work: CURVE CELL BAG (hexa)",
+          "Related work: CURVE CELL BAG (HEXA)",
           "Tokyo: YKK60 Building, 1F AZ1 (October 29–30, 2026)",
           "Osaka: MyDome Osaka, 3F, Halls E & F (October 7–8, 2026)",
         ],
         ja: [
           "第26回YKKファスニングアワード 入選作品ファッションショー",
-          "関連作品：CURVE CELL BAG (hexa)",
+          "関連作品：CURVE CELL BAG (HEXA)",
           "東京：YKK60ビル 1階 AZ1（2026年10月29日〜30日）",
           "大阪：マイドームおおさか 3階 E・Fホール（2026年10月7日〜8日）",
         ],
