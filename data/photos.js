@@ -8,12 +8,12 @@ window.PHOTOS = {
     "images/works/kirigami-bag/photos/05.gif",
     "images/works/kirigami-bag/photos/06.gif"
   ],
-  "leather-cell-vest": [
-    "images/works/leather-cell-vest/photos/01.jpg",
-    "images/works/leather-cell-vest/photos/06.jpg",
-    "images/works/leather-cell-vest/photos/07.jpg",
-    "images/works/leather-cell-vest/photos/08.jpg",
-    "images/works/leather-cell-vest/photos/09.jpg"
+  "nuishiru": [
+    "images/works/nuishiru/photos/01.jpg",
+    "images/works/nuishiru/photos/02.jpg",
+    "images/works/nuishiru/photos/03.jpg",
+    "images/works/nuishiru/photos/04.jpg",
+    "images/works/nuishiru/photos/05.jpg"
   ],
   "curve-cell": [
     "images/works/curve-cell/photos/01.jpg",
@@ -31,12 +31,12 @@ window.PHOTOS = {
     "images/works/extended-skin/photos/05.jpg",
     "images/works/extended-skin/photos/06.gif"
   ],
-  "nuishiru": [
-    "images/works/nuishiru/photos/01.jpg",
-    "images/works/nuishiru/photos/02.jpg",
-    "images/works/nuishiru/photos/03.jpg",
-    "images/works/nuishiru/photos/04.jpg",
-    "images/works/nuishiru/photos/05.jpg"
+  "leather-cell-vest": [
+    "images/works/leather-cell-vest/photos/01.jpg",
+    "images/works/leather-cell-vest/photos/06.jpg",
+    "images/works/leather-cell-vest/photos/07.jpg",
+    "images/works/leather-cell-vest/photos/08.jpg",
+    "images/works/leather-cell-vest/photos/09.jpg"
   ],
   "3d-printed-textiles": [
     "images/works/3d-printed-textiles/photos/01.jpg",

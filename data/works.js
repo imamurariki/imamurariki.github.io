@@ -79,6 +79,147 @@ window.WORKS = [
   },
 
   {
+    id: "nuishiru",
+    title: { en: "NUISHIRU", ja: "ぬいしる" },
+    localizeTitle: true,
+    year: "2026",
+    summary: {
+      en: "NUISHIRU by Riki Imamura: a system for creating flexible, sew-on tactile tags with braille and raised patterns using NUISHIRU CAD and 3D printing, tailored to individual tactile perception and uses.",
+      ja: "今村吏希による「ぬいしる」。ぬいしる CADと3Dプリンタを用い、触知のしやすさの個人差や用途に応じて、点字や凹凸の模様を備えた柔軟な縫いつけ式触知タグを制作するシステム。",
+    },
+    photoDir: "photo/nuishiru",
+    portfolio: {
+      title: { en: "View full portfolio (PDF)", ja: "ポートフォリオはこちら（PDF）" },
+      file: "files/nuishiru_portfolio.pdf",
+    },
+    overview: {
+      en: [
+        "NUISHIRU is a system for creating tactile tags that convey information through braille and raised patterns, designed primarily for people who are blind or have low vision. The tags can be sewn onto fabric items such as clothing and bags.",
+        "Using dedicated configurator software called “NUISHIRU CAD,” users can freely customize the size, outline, braille content, and pattern structure of a tag to generate a 3D model. The resulting model can then be 3D printed to produce a flexible “NUISHIRU TAG.”",
+        "The project aims to establish a universal fabrication system that enables anyone, anywhere, at any time, to create soft tactile markers tailored to individual differences in tactile perception and intended uses.",
+      ],
+      ja: [
+        "主に視覚障害のある人を対象とした、点字や凹凸の模様によって情報を伝える触知タグの制作システム。制作したタグは、衣服やバッグなどの布地に縫いつけることができる。",
+        "専用のコンフィギュレーターソフトウェア「ぬいしる CAD」を用いて、タグの大きさや外形、点字の内容、模様の構造などを自由に調整し、3Dモデルを生成する。生成した3Dモデルを3Dプリンタで造形することで、柔軟性のある「ぬいしるタグ」を制作することができる。",
+        "いつでも、誰でも、どこでも、触知のしやすさの個人差や用途に応じた、柔らかな「触って分かる目印」を制作できるユニバーサルな仕組みを目指す。",
+      ],
+    },
+    credits: [
+      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
+      { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
+    ],
+    links: {
+      software: [
+        {
+          title: { en: "NUISHIRU CAD", ja: "ぬいしるCAD" },
+          url: "https://nuishiru-cad.vercel.app",
+          description: {
+            en: "A dedicated web application for generating 3D models of NUISHIRU tags in STL format. The generated data can be used to produce NUISHIRU tags with a 3D printer.",
+            ja: "ぬいしるタグの3Dデータ（STL形式）を生成するための専用Webアプリです。生成したデータを使って、3Dプリンタでぬいしるタグを制作できます。",
+          },
+        },
+      ],
+    },
+  },
+
+  {
+    id: "curve-cell",
+    title: "CURVE CELL BAG (HEXA)",
+    year: "2026",
+    category: { en: "Structure / 3D Printing", ja: "構造 / 3Dプリント" },
+    tags: ["design", "technology"],
+    summary: {
+      en: "CURVE CELL BAG (HEXA) by Riki Imamura: a modular bag of “CURVE CELL” units made with 3D-printed components and YKK’s PLANCER® snap fasteners, joined without adhesives.",
+      ja: "今村吏希による CURVE CELL BAG (HEXA)。3DプリントパーツとYKKのスナップボタン「PLANCER®」によるユニット「CURVE CELL」を、接着剤を使わずに組み合わせたモジュール式のバッグ。",
+    },
+    photoDir: "photo/C",
+    overviewLead: {
+      en: "Selected work in the Fashion Goods Category of the 26th YKK FASTENING AWARDS.",
+      ja: "第26回YKKファスニングアワードファッショングッズ部門入選作品。",
+    },
+    portfolio: {
+      title: { en: "View full portfolio (PDF)", ja: "ポートフォリオはこちら（PDF）" },
+      file: "files/ykk_portfolio.pdf",
+    },
+    overview: {
+      en: [
+        "CURVE CELL BAG (HEXA) is a modular bag constructed from individual “CURVE CELL” units made with 3D-printed components and YKK’s PLANCER® snap fasteners.",
+        "Inspired by the interlacing structure of plain-woven fabric, the units are connected without the use of adhesives.",
+        "By rearranging the CURVE CELL units, the bag can be adapted in size and color to suit different uses and preferences. Its modular construction also allows individual units to be replaced or repaired.",
+      ],
+      ja: [
+        "3DプリントパーツとYKKのスナップボタン「PLANCER®」から構成される独自のユニット「CURVE CELL」を組み合わせた、モジュール式のバッグ。",
+        "布地の平織りに着想を得た独特の構造により、接着剤を一切使用せずに各ユニットを接合している。",
+        "CURVE CELLを組み替えることで、用途や好みに応じたサイズやカラーへの変更が可能であり、個々のユニットの交換・修理にも対応している。",
+      ],
+    },
+    credits: [
+      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
+      {
+        label: { en: "Intellectual Property Rights", ja: "知的財産権" },
+        value: {
+          en: "Assigned to YKK Corporation or its designated company under the entry rules of the 26th YKK FASTENING AWARDS (2026).",
+          ja: "第26回YKKファスニングアワード（2026年度）の募集要項に基づき、YKK株式会社またはその指定会社に譲渡。",
+        },
+      },
+    ],
+    awards: [{ id: "ykk-fastening-awards-26" }],
+    exhibitions: [
+      { id: "ykk-fastening-creation-2027" },
+    ],
+    links: {
+      data: [
+        {
+          title: { en: "3D Model & Printing Guide (ZIP)", ja: "3Dモデル・プリントガイド(ZIP)" },
+          url: "https://github.com/imamurariki/curve-cell-bag/releases/download/v1.0.0/curve-cell-bag.zip",
+          description: {
+            en: "Includes 3D-printable CURVE CELL components and a printing guide. This is not a complete 3D model of the assembled bag.",
+            ja: "CURVE CELL BAG (HEXA)に使用した3Dプリント用セルパーツとプリントガイドを収録しています。完成したバッグ全体の3Dモデルではありません。",
+          },
+          license: {
+            en: "3D model (STL): CC BY-NC 4.0. Non-commercial use, modification and redistribution are permitted with attribution, a license link and an indication of changes.",
+            ja: "3Dモデル（STL）：CC BY-NC 4.0。作者表記・ライセンスへのリンク・改変の明示を条件に、非営利での利用・改変・再配布が可能です。",
+          },
+          licenseUrl: "https://github.com/imamurariki/curve-cell-bag/blob/main/LICENSE.md",
+        },
+      ],
+    },
+  },
+
+  {
+    id: "extended-skin",
+    title: "EXTENDED SKIN",
+    year: "2026",
+    category: { en: "Fashion Design / 3D Printing", ja: "ファッションデザイン / 3Dプリント" },
+    tags: ["design", "technology"],
+    summary: {
+      en: "EXTENDED SKIN by Riki Imamura explores clothing as an extension of the skin. Textiles are 3D printed directly in garment pattern shapes with distinct properties for each part.",
+      ja: "今村吏希による EXTENDED SKIN。肌の拡張による身体表現を探求し、パーツごとに構造を変えたテキスタイルを衣服の型紙形状に直接3Dプリントすることで、裁断時の端材をなくした作品。",
+    },
+    photoDir: "photo/extended-skin",
+    overviewLead: {
+      en: "A work that passed the first screening of Next Fashion Designer of Tokyo 2027 (Free Category).",
+      ja: "Next Fashion Designer of Tokyo 2027（フリー部門） 一次審査通過作品。",
+    },
+    overview: {
+      en: [
+        "Today, it has become common to select clothing based on physical characteristics, including skin tone and body shape, through approaches such as personal color analysis and body shape analysis.",
+        "EXTENDED SKIN questions this relationship and explores new forms of bodily expression by extending the skin itself.",
+        "Garment pattern pieces are directly fabricated using 3D printing to express the extension of the skin. Eliminating the cutting process also eliminates material offcuts generated during cutting.",
+        "By employing different structures of custom-developed 3D-printed textiles, individual garment components can exhibit distinct functional properties while using the same material.",
+      ],
+      ja: [
+        "現代では、パーソナルカラー診断や骨格診断など、肌をはじめとする身体的特徴を基準に衣服を選ぶことが一般的になっている。",
+        "EXTENDED SKINは、こうした関係性を問い直し、肌そのものを拡張することで、新たな身体表現を追求する試みである。",
+        "3Dプリンタを用いて衣服の型紙形状を直接造形することで、皮膚の拡張を表現する。また、裁断工程を省くことで、裁断時に発生する端材をなくしている。",
+        "独自に開発した3Dプリントテキスタイルの構造を使い分けることで、同一の素材を用いながらも、パーツごとに異なる機能性を持たせている。",
+      ],
+    },
+    credits: [{ label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" }],
+    awards: [{ id: "nfdt-2027" }],
+  },
+
+  {
     id: "leather-cell-vest",
     title: "LEATHER CELL VEST",
     year: "2026",
@@ -132,147 +273,6 @@ window.WORKS = [
         {
           title: { en: "Japan Leather Award 2026 — Winner Interview", ja: "ジャパンレザーアワード2026 受賞者インタビュー" },
           url: "https://award.jlia.or.jp/interview/2026/imamura/",
-        },
-      ],
-    },
-  },
-
-  {
-    id: "curve-cell",
-    title: "CURVE CELL BAG (hexa)",
-    year: "2026",
-    category: { en: "Structure / 3D Printing", ja: "構造 / 3Dプリント" },
-    tags: ["design", "technology"],
-    summary: {
-      en: "CURVE CELL BAG (hexa) by Riki Imamura: a modular bag of “CURVE CELL” units made with 3D-printed components and YKK’s PLANCER® snap fasteners, joined without adhesives.",
-      ja: "今村吏希による CURVE CELL BAG (hexa)。3DプリントパーツとYKKのスナップボタン「PLANCER®」によるユニット「CURVE CELL」を、接着剤を使わずに組み合わせたモジュール式のバッグ。",
-    },
-    photoDir: "photo/C",
-    overviewLead: {
-      en: "Selected work in the Fashion Goods Category of the 26th YKK FASTENING AWARDS.",
-      ja: "第26回YKKファスニングアワードファッショングッズ部門入選作品。",
-    },
-    portfolio: {
-      title: { en: "View full portfolio (PDF)", ja: "ポートフォリオはこちら（PDF）" },
-      file: "files/ykk_portfolio.pdf",
-    },
-    overview: {
-      en: [
-        "CURVE CELL BAG (hexa) is a modular bag constructed from individual “CURVE CELL” units made with 3D-printed components and YKK’s PLANCER® snap fasteners.",
-        "Inspired by the interlacing structure of plain-woven fabric, the units are connected without the use of adhesives.",
-        "By rearranging the CURVE CELL units, the bag can be adapted in size and color to suit different uses and preferences. Its modular construction also allows individual units to be replaced or repaired.",
-      ],
-      ja: [
-        "3DプリントパーツとYKKのスナップボタン「PLANCER®」から構成される独自のユニット「CURVE CELL」を組み合わせた、モジュール式のバッグ。",
-        "布地の平織りに着想を得た独特の構造により、接着剤を一切使用せずに各ユニットを接合している。",
-        "CURVE CELLを組み替えることで、用途や好みに応じたサイズやカラーへの変更が可能であり、個々のユニットの交換・修理にも対応している。",
-      ],
-    },
-    credits: [
-      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
-      {
-        label: { en: "Intellectual Property Rights", ja: "知的財産権" },
-        value: {
-          en: "Assigned to YKK Corporation or its designated company under the entry rules of the 26th YKK FASTENING AWARDS (2026).",
-          ja: "第26回YKKファスニングアワード（2026年度）の募集要項に基づき、YKK株式会社またはその指定会社に譲渡。",
-        },
-      },
-    ],
-    awards: [{ id: "ykk-fastening-awards-26" }],
-    exhibitions: [
-      { id: "ykk-fastening-creation-2027" },
-    ],
-    links: {
-      data: [
-        {
-          title: { en: "3D Model & Printing Guide (ZIP)", ja: "3Dモデル・プリントガイド(ZIP)" },
-          url: "https://github.com/imamurariki/curve-cell-bag/releases/download/v1.0.0/curve-cell-bag.zip",
-          description: {
-            en: "Includes 3D-printable CURVE CELL components and a printing guide. This is not a complete 3D model of the assembled bag.",
-            ja: "CURVE CELL BAGに使用した3Dプリント用セルパーツとプリントガイドを収録しています。完成したバッグ全体の3Dモデルではありません。",
-          },
-          license: {
-            en: "3D model (STL): CC BY-NC 4.0. Non-commercial use, modification and redistribution are permitted with attribution, a license link and an indication of changes.",
-            ja: "3Dモデル（STL）：CC BY-NC 4.0。作者表記・ライセンスへのリンク・改変の明示を条件に、非営利での利用・改変・再配布が可能です。",
-          },
-          licenseUrl: "https://github.com/imamurariki/curve-cell-bag/blob/main/LICENSE.md",
-        },
-      ],
-    },
-  },
-
-  {
-    id: "extended-skin",
-    title: "EXTENDED SKIN",
-    year: "2026",
-    category: { en: "Fashion Design / 3D Printing", ja: "ファッションデザイン / 3Dプリント" },
-    tags: ["design", "technology"],
-    summary: {
-      en: "EXTENDED SKIN by Riki Imamura explores clothing as an extension of the skin. Textiles are 3D printed directly in garment pattern shapes with distinct properties for each part.",
-      ja: "今村吏希による EXTENDED SKIN。肌の拡張による身体表現を探求し、パーツごとに構造を変えたテキスタイルを衣服の型紙形状に直接3Dプリントすることで、裁断時の端材をなくした作品。",
-    },
-    photoDir: "photo/extended-skin",
-    overviewLead: {
-      en: "A work that passed the first screening of Next Fashion Designer of Tokyo 2027.",
-      ja: "Next Fashion Designer of Tokyo 2027 一次審査通過作品。",
-    },
-    overview: {
-      en: [
-        "Today, it has become common to select clothing based on physical characteristics, including skin tone and body shape, through approaches such as personal color analysis and body shape analysis.",
-        "EXTENDED SKIN questions this relationship and explores new forms of bodily expression by extending the skin itself.",
-        "Garment pattern pieces are directly fabricated using 3D printing to express the extension of the skin. Eliminating the cutting process also eliminates material offcuts generated during cutting.",
-        "By employing different structures of custom-developed 3D-printed textiles, individual garment components can exhibit distinct functional properties while using the same material.",
-      ],
-      ja: [
-        "現代では、パーソナルカラー診断や骨格診断など、肌をはじめとする身体的特徴を基準に衣服を選ぶことが一般的になっている。",
-        "EXTENDED SKINは、こうした関係性を問い直し、肌そのものを拡張することで、新たな身体表現を追求する試みである。",
-        "3Dプリンタを用いて衣服の型紙形状を直接造形することで、皮膚の拡張を表現する。また、裁断工程を省くことで、裁断時に発生する端材をなくしている。",
-        "独自に開発した3Dプリントテキスタイルの構造を使い分けることで、同一の素材を用いながらも、パーツごとに異なる機能性を持たせている。",
-      ],
-    },
-    credits: [{ label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" }],
-    awards: [{ id: "nfdt-2027" }],
-  },
-
-  {
-    id: "nuishiru",
-    title: { en: "NUISHIRU", ja: "ぬいしる" },
-    localizeTitle: true,
-    year: "2026",
-    summary: {
-      en: "NUISHIRU by Riki Imamura: a system for creating flexible, sew-on tactile tags with braille and raised patterns using NUISHIRU CAD and 3D printing, tailored to individual tactile perception and uses.",
-      ja: "今村吏希による「ぬいしる」。ぬいしる CADと3Dプリンタを用い、触知のしやすさの個人差や用途に応じて、点字や凹凸の模様を備えた柔軟な縫いつけ式触知タグを制作するシステム。",
-    },
-    photoDir: "photo/nuishiru",
-    portfolio: {
-      title: { en: "View full portfolio (PDF)", ja: "ポートフォリオはこちら（PDF）" },
-      file: "files/nuishiru_portfolio.pdf",
-    },
-    overview: {
-      en: [
-        "NUISHIRU is a system for creating tactile tags that convey information through braille and raised patterns, designed primarily for people who are blind or have low vision. The tags can be sewn onto fabric items such as clothing and bags.",
-        "Using dedicated configurator software called “NUISHIRU CAD,” users can freely customize the size, outline, braille content, and pattern structure of a tag to generate a 3D model. The resulting model can then be 3D printed to produce a flexible “NUISHIRU TAG.”",
-        "The project aims to establish a universal fabrication system that enables anyone, anywhere, at any time, to create soft tactile markers tailored to individual differences in tactile perception and intended uses.",
-      ],
-      ja: [
-        "主に視覚障害のある人を対象とした、点字や凹凸の模様によって情報を伝える触知タグの制作システム。制作したタグは、衣服やバッグなどの布地に縫いつけることができる。",
-        "専用のコンフィギュレーターソフトウェア「ぬいしる CAD」を用いて、タグの大きさや外形、点字の内容、模様の構造などを自由に調整し、3Dモデルを生成する。生成した3Dモデルを3Dプリンタで造形することで、柔軟性のある「ぬいしるタグ」を制作することができる。",
-        "いつでも、誰でも、どこでも、触知のしやすさの個人差や用途に応じた、柔らかな「触って分かる目印」を制作できるユニバーサルな仕組みを目指す。",
-      ],
-    },
-    credits: [
-      { label: { en: "Design", ja: "デザイン" }, value: "Riki Imamura" },
-      { label: { en: "Software", ja: "ソフトウェア" }, value: "Riki Imamura" },
-    ],
-    links: {
-      software: [
-        {
-          title: { en: "NUISHIRU CAD", ja: "ぬいしるCAD" },
-          url: "https://nuishiru-cad.vercel.app",
-          description: {
-            en: "A dedicated web application for generating 3D models of NUISHIRU tags in STL format. The generated data can be used to produce NUISHIRU tags with a 3D printer.",
-            ja: "ぬいしるタグの3Dデータ（STL形式）を生成するための専用Webアプリです。生成したデータを使って、3Dプリンタでぬいしるタグを制作できます。",
-          },
         },
       ],
     },
