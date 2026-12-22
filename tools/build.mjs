@@ -79,6 +79,23 @@ const website = {
   inLanguage: ["en", "ja"],
   author: { "@id": personId },
 };
+const projects = {
+  "@type": "ItemList",
+  name: ui("projects"),
+  itemListElement: WORKS.map((w, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    item: {
+      "@type": "CreativeWork",
+      name: workTitle(w),
+      ...(w.localizeTitle && { alternateName: en(w.title) }),
+      url: base + workUrl(w),
+      description: ja(w.summary),
+      image: PHOTOS[w.id] ? base + PHOTOS[w.id][0] : undefined,
+      creator: { "@id": personId },
+    },
+  })),
+};
 const profilePage = {
   "@type": "ProfilePage",
   "@id": `${base}about.html`,
@@ -147,7 +164,7 @@ ${WORKS.map((w) => `      <li><a href="${workUrl(w)}">${esc(workTitle(w))}</a></
 /* ---------- pages ---------- */
 
 const pages = [
-  { file: "index.html", page: "works", data: ["works", "photos"], path: "", ...SEO.pages.works, ld: [website, person] },
+  { file: "index.html", page: "works", data: ["works", "photos"], path: "", ...SEO.pages.works, ld: [website, person, projects] },
   { file: "about.html", page: "about", data: ["profile"], path: "about.html", ...SEO.pages.about, ld: [person, profilePage] },
   { file: "contact.html", page: "contact", path: "contact.html", ...SEO.pages.contact },
   // 作品詳細は ?id= ごとに URL が変わるので canonical とタイトルは main.js が設定する
